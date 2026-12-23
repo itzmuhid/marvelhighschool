@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050814">
+
+  <title>Marvel Universe High School</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="cosmic-bg"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+
+    <a href="#home" class="brand">
+      <span class="brand-logo logo-mark">M</span>
+
+      <div class="brand-text">
+        <span class="marvel-badge">MARVEL</span>
+        <span class="school-name">UNIVERSE HIGH SCHOOL</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#headteacher" class="nav-link">Head Teacher</a>
+      <a href="#faculty" class="nav-link">Faculty</a>
+      <a href="#departments" class="nav-link">Departments</a>
+      <a href="#campus" class="nav-link">Campus Life</a>
+
+      <div class="nav-auth">
+        <button class="btn-login student-btn" data-role="student">
+          Student Login
+        </button>
+
+        <button class="btn-login teacher-btn" data-role="teacher">
+          Teacher Login
+        </button>
+      </div>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle Menu"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+
+    <div class="hero-pill">
+      EARTH-616 • EST. 1963 • OFFICIAL ACADEMY PORTAL
+    </div>
+
+    <h1 class="hero-title">
+      WELCOME TO <br>
+      <span class="gradient-text">MARVEL UNIVERSE</span><br>
+      HIGH SCHOOL
+    </h1>
+
+    <p class="hero-subtitle">
+      Where extraordinary minds are forged by legends.
+      Guided by Head Teacher <strong>Professor X</strong>,
+      learn Physics from Iron Man, Higher Math from
+      Doctor Strange, and Computer Science from Shuri.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#faculty" class="btn-primary">
+        Meet The Teachers
+      </a>
+
+      <button class="btn-secondary" data-open-login="student">
+        Enter Student Portal
+      </button>
+    </div>
+
+    <div class="hero-stats">
+
+      <div class="stat-item">
+        <span class="stat-num">616</span>
+        <span class="stat-label">Active Students</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-num">9</span>
+        <span class="stat-label">Legendary Faculty</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Multiverse Pass Rate</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HEAD TEACHER -->
+<section id="headteacher" class="section headteacher-section">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">OFFICE OF THE HEADMASTER</span>
+
+      <h2 class="section-title">
+        HEAD <span class="red-text">TEACHER</span>
+      </h2>
+    </div>
+
+    <div class="headteacher-card">
+
+      <div class="ht-image-wrap">
+        <img
+          src="professor-x.jpg"
+          alt="Professor Charles Xavier"
+          class="ht-image">
+      </div>
+
+      <div class="ht-info">
+
+        <div class="ht-rank">
+          FOUNDER &amp; HEAD TEACHER
+        </div>
+
+        <h3 class="ht-name">
+          Professor Charles Xavier
+        </h3>
+
+        <p class="ht-title">
+          Ph.D. in Genetics, Biophysics &amp; Psychology • Cerebro Hall
+        </p>
+
+        <blockquote class="ht-quote">
+          “Mutation or mastery, every student carries an
+          infinite universe inside their mind. At Marvel
+          Universe High School, we don’t just teach
+          subjects—we awaken your greatest potential.”
+        </blockquote>
+
+        <div class="ht-badges">
+          <span>Telepathic Mentoring</span>
+          <span>Student Ethics</span>
+          <span>Cerebro Research</span>
+          <span>Leadership</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACULTY -->
+<section id="faculty" class="section faculty-section">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">AVENGERS &amp; X-MEN FACULTY</span>
+
+      <h2 class="section-title">
+        SUBJECT <span class="red-text">TEACHERS</span>
+      </h2>
+
+      <p class="section-desc">
+        Filter by department to explore the heroes leading each classroom.
+      </p>
+    </div>
+
+    <div class="filter-bar">
+
+      <button class="filter-btn active" data-filter="all">
+        All Teachers
+      </button>
+
+      <button class="filter-btn" data-filter="science">
+        Science &amp; Tech
+      </button>
+
+      <button class="filter-btn" data-filter="mystic">
+        Math &amp; Mystic
+      </button>
+
+      <button class="filter-btn" data-filter="humanities">
+        Arts &amp; Humanities
+      </button>
+
+    </div>
+
+    <div class="faculty-grid" id="facultyGrid"></div>
+
+  </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section id="departments" class="section departments-section">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">ACADEMIC DIVISIONS</span>
+
+      <h2 class="section-title">
+        SCHOOL <span class="red-text">DEPARTMENTS</span>
+      </h2>
+    </div>
+
+    <div class="dept-grid">
+
+      <div class="dept-card">
+        <div class="dept-icon">⚡</div>
+        <h3>Stark Physics &amp; Robotics Lab</h3>
+        <p>
+          Quantum mechanics, arc-reactor energy theory,
+          aerospace engineering, and hands-on robotics.
+        </p>
+      </div>
+
+      <div class="dept-card">
+        <div class="dept-icon">🌀</div>
+        <h3>Kamar-Taj Mathematics</h3>
+        <p>
+          Higher calculus, multiverse geometry,
+          probability theory, and temporal logic.
+        </p>
+      </div>
+
+      <div class="dept-card">
+        <div class="dept-icon">💻</div>
+        <h3>Wakanda ICT &amp; AI Center</h3>
+        <p>
+          Neural networks, cybersecurity, programming,
+          and holographic interface design.
+        </p>
+      </div>
+
+      <div class="dept-card">
+        <div class="dept-icon">🛡️</div>
+        <h3>S.H.I.E.L.D. Leadership &amp; PE</h3>
+        <p>
+          World history, teamwork, ethics,
+          and physical conditioning.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS NOTICES -->
+<section id="campus" class="section campus-section">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">LATEST FROM CEREBRO</span>
+
+      <h2 class="section-title">
+        CAMPUS <span class="red-text">NOTICES</span>
+      </h2>
+    </div>
+
+    <div class="notice-grid">
+
+      <div class="notice-card">
+        <span class="notice-date">DEC 26, 2026</span>
+        <h4>Annual Stark Science Fair</h4>
+        <p>
+          Submit your prototype blueprints to Arc Lab 01.
+          Top project earns a lab internship.
+        </p>
+      </div>
+
+      <div class="notice-card">
+        <span class="notice-date">JAN 04, 2027</span>
+        <h4>Multiverse Math Olympiad</h4>
+        <p>
+          Registration is now open via the Student Portal.
+          Practice sessions are held daily.
+        </p>
+      </div>
+
+      <div class="notice-card">
+        <span class="notice-date">JAN 12, 2027</span>
+        <h4>Parent-Teacher Assembly</h4>
+        <p>
+          Professor X and all department heads will host
+          the winter progress review.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-content">
+
+    <div class="footer-brand">
+      <span class="footer-logo logo-mark">M</span>
+
+      <div>
+        <h4>MARVEL UNIVERSE HIGH SCHOOL</h4>
+        <p>1407 Graymalkin Lane, Earth-616</p>
+      </div>
+    </div>
+
+    <p class="footer-copy">
+      © 2026 Marvel Universe High School.
+      Built with HTML, CSS &amp; JavaScript.
+    </p>
+
+  </div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal-backdrop" id="loginModal" aria-hidden="true">
+
+  <div class="modal-box">
+
+    <button class="modal-close" id="closeModal" aria-label="Close">
+      &times;
+    </button>
+
+    <div class="modal-header">
+
+      <span class="modal-logo logo-mark">M</span>
+
+      <h3 id="modalTitle">Student Portal Login</h3>
+
+      <p id="modalSubtitle">
+        Access your classes, assignments, and grades.
+      </p>
+
+    </div>
+
+    <div class="role-tabs">
+
+      <button class="role-tab active" data-tab="student">
+        Student Login
+      </button>
+
+      <button class="role-tab" data-tab="teacher">
+        Teacher Login
+      </button>
+
+    </div>
+
+    <form id="loginForm" class="login-form">
+
+      <div class="form-group">
+        <label for="userId" id="userIdLabel">
+          Student ID / Email
+        </label>
+
+        <input
+          type="text"
+          id="userId"
+          placeholder="Enter your ID or Email"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required>
+      </div>
+
+      <div class="form-row">
+
+        <label class="checkbox-label">
+          <input type="checkbox" checked>
+          Remember me
+        </label>
+
+        <a href="#" class="forgot-link" id="demoFillBtn">
+          Auto-fill Demo
+        </a>
+
+      </div>
+
+      <button type="submit" class="btn-submit" id="submitBtn">
+        Sign In to Student Portal
+      </button>
+
+      <div id="loginStatus" class="login-status"></div>
+
+    </form>
+  </div>
+</div>
+
+<!-- TEACHER PROFILE MODAL -->
+<div class="modal-backdrop" id="profileModal" aria-hidden="true">
+
+  <div class="modal-box profile-modal-box">
+
+    <button class="modal-close" id="closeProfileModal" aria-label="Close">
+      &times;
+    </button>
+
+    <div id="profileContent"></div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
